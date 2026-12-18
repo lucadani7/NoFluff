@@ -1,0 +1,56 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# uv / Python virtual environments
+backend/.venv/
+backend/.uv-cache/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Django
+backend/media/
+backend/staticfiles/
+backend/db.sqlite3*
+*.log
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Ruff / linters
+backend/.ruff_cache/
+.ruff_cache/
+
+# Node / pnpm / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+frontend/*.tsbuildinfo
+frontend/.eslintcache
+
+# Generated API client artifacts (optional: remove if you commit them)
+frontend/src/lib/api.generated.ts
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo

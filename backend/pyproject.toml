@@ -1,0 +1,29 @@
+[project]
+name = "nofluff-backend"
+version = "0.1.0"
+description = "Backend for NoFluff multi-domain technical language platform"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "django==6.1.4",
+    "django-ninja>=1.3,<2.0",
+    "gunicorn==27.0.1",
+    "psycopg[binary]>=3.2,<4.0",
+    "pydantic>=2.9,<3.0",
+    "python-dotenv>=1.0,<2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3,<9.0",
+    "pytest-django>=4.9,<5.0",
+    "ruff>=0.8,<1.0",
+]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
+pythonpath = ["."]
+testpaths = ["evaluator/tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
